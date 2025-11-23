@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Principal - Lobasos Gaming</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at center, #000814, #000000 80%);
+            color: white;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .portal {
+            text-align: center;
+            animation: fade 2s ease-in-out;
+        }
+
+        @keyframes fade {
+            0% {opacity: 0;}
+            100% {opacity: 1;}
+        }
+
+        /* Logo animado */
+        .portal img {
+            width: 200px;
+            filter: drop-shadow(0 0 25px #00eaff);
+            animation: pulse 4s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Título ÉPICO */
+        h1 {
+            font-size: 52px;
+            margin-top: 20px;
+            letter-spacing: 4px;
+            text-shadow: 0 0 20px #00eaff;
+            color: #00eaff;
+        }
+
+        /* Contenedor de botones */
+        .links {
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        /* Botones Míticos */
+        .btn {
+            width: 260px;
+            padding: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            color: black;
+            background: #00eaff;
+            border-radius: 12px;
+            box-shadow: 0 0 15px #00eaff;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 25px #00eaff;
+        }
+
+        /* Línea pequeña decorativa */
+        .line {
+            width: 160px;
+            height: 3px;
+            background: #00eaff;
+            margin: 25px auto;
+            box-shadow: 0 0 8px #00eaff;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="portal">
+        <img src="loboratorio5/logo imagen/LGOO DE LOBASOS.png" alt="Logo Lobasos Gaming">
+
+        <h1>LOBASOS GAMING</h1>
+
+        <div class="line"></div>
+
+        <div class="links">
+            <a href="loboratorio1/ejercicio1.html" class="btn">laboratorio1</a>
+            <a href="laboratorio2/ejercicio2.html" class="btn">laboratorio2</a>
+            <a href="loboratorio3/ejercicio3.html" class="btn">laboratorio3</a>
+            <a href="laboratorio4/ejercicio4.html" class="btn">laboratorio4</a>
+            <a href="laboratorio4/ejercicio4.2.html" class="btn">laboratorio4.2</a>
+            <a href="loboratorio5/ejercicio5.html" class="btn">laboratorio5</a>
+            <a href="laboratorio6/ejercicio6.html" class="btn">laboratorio6</a>
+
+        </div>
+    </div>
+
+</body>
+</html>

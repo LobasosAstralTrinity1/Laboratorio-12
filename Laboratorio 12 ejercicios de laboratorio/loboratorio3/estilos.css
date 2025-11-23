@@ -1,0 +1,18 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: rgb(20, 171, 231);
+    padding: 10px;
+}
+.grid-container>div{
+    background-color: rgb(187, 184, 206);
+    border: 1px solid rgb(2, 22, 20);
+    padding: 20px 0;
+    font-size: 30px;
+    text-align: center;
+    
+}
+.item1{
+    grid-row-start:  1;
+    grid-row-end: 3;
+}
